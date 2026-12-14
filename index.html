@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Düz Okey</title>
+<style>
+body {
+  background: #075b37;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 25px;
+}
+input, button {
+  padding: 13px;
+  margin: 8px;
+  border-radius: 8px;
+  border: none;
+}
+button {
+  background: #f5c542;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<h1>🀄 DÜZ OKEY</h1>
+<input id="nick" placeholder="Nickini yaz">
+<br>
+<button onclick="oyun()">Odaya Katıl</button>
+<h2 id="sonuc"></h2>
+
+<script>
+function oyun() {
+ const nick = document.getElementById("nick").value.trim();
+ if (!nick) {
+  alert("Önce nickini yaz!");
+  return;
+ }
+ document.getElementById("sonuc").innerText =
+ nick + " oyuna katıldı!";
+}
+</script>
+</body>
+</html>
